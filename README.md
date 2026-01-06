@@ -110,7 +110,7 @@ Contoh bagian konfigurasi:
 	  "tagline": "Cepat, bersih, wangi — layanan laundry profesional untuk Anda.",
 	
 	  "kontak": {
-	    "whatsapp": "6281234567890",
+	    "whatsapp": "08586929...",
 	    "telegram": "@laundry_rizki",
 	
 	  },
