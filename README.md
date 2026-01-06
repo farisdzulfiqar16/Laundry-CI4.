@@ -173,3 +173,4 @@ landasan untuk pengembangan lebih lanjut.
 **Program Studi** : Teknik Informatika  
 **Proyek** : Sistem Informasi Laundry Rizki  
 **Tahun** : 2025
+"# Laundry-CI4." 
